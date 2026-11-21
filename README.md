@@ -1,50 +1,59 @@
 <div align="center">
   <h1>Alysson Santos</h1>
-  <p><strong>Desenvolvimento de sites e sistemas.</strong></p>
+  <p><strong>Desenvolvimento Web e de Sistemas</strong></p>
+  <p>🎓 Sistemas de Informação | UFS</p>
   <p>
     <a href="https://github.com/AlyssonAPSantos">GitHub</a>
     ·
-    <a href="https://github.com/AlyssonAPSantos?tab=repositories">Projetos</a>
+    <a href="https://www.linkedin.com/in/alysson-apsantos/">LinkedIn</a>
+    ·
+    <a href="https://www.instagram.com/alyssonapsantos/">Instagram</a>
   </p>
 </div>
 
 ## Sobre mim
 
-Sou Alysson Santos e utilizo este espaço para apresentar meus estudos, projetos e evolução no desenvolvimento de software. Tenho interesse em construir soluções bem organizadas, compreender os fundamentos da computação e transformar ideias em projetos funcionais.
+Sou estudante de **Sistemas de Informação na UFS** e desenvolvedor Web e de sistemas. Utilizo este espaço para apresentar meus projetos, consolidar conhecimentos e construir minha carreira em tecnologia com soluções práticas, organizadas e funcionais.
 
-## Foco atual
+## Foco profissional
 
-- Desenvolvimento de sistemas e aplicações em C e C++
-- Lógica de programação, estruturas de dados e fundamentos de computação
-- Projetos práticos para consolidar conhecimento e criar um portfólio consistente
+- Desenvolvimento Web e de sistemas
+- Construção de soluções digitais com atenção à organização e à experiência de uso
+- Evolução contínua por meio de projetos práticos e aprendizado consistente
 
-## Projetos em destaque
+## Portfólio
 
 ### Sistema de Gestão da Escola de Música
 
 Sistema desenvolvido em C para gerenciamento de uma escola de música.
 
-[Ver projeto →](https://github.com/AlyssonAPSantos/Sistema_de_Gestao_da_Escola_de_Musica)
+[Conhecer o projeto →](https://github.com/AlyssonAPSantos/Sistema_de_Gestao_da_Escola_de_Musica)
 
 ### Jogo Resta Um
 
 Implementação do clássico jogo de tabuleiro Resta Um em C++.
 
-[Ver projeto →](https://github.com/AlyssonAPSantos/Jogo-Resta-Um)
+[Conhecer o projeto →](https://github.com/AlyssonAPSantos/Jogo-Resta-Um)
 
-## Tecnologias
+## Tecnologias dos projetos atuais
 
 <p>
-  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
-## Em evolução
+## Objetivo
 
-Este perfil será atualizado com novos projetos, melhorias de documentação e experiências práticas à medida que minha jornada de desenvolvimento avançar.
+Construir uma carreira sólida em tecnologia, desenvolvendo sites, sistemas e soluções que transformem necessidades em experiências digitais úteis.
+
+## Contato
+
+- **E-mail:** [alysson.apsantos.oficial@gmail.com](mailto:alysson.apsantos.oficial@gmail.com)
+- **LinkedIn:** [linkedin.com/in/alysson-apsantos](https://www.linkedin.com/in/alysson-apsantos/)
+- **Instagram:** [@alyssonapsantos](https://www.instagram.com/alyssonapsantos/)
 
 <div align="center">
-  <sub>Construindo conhecimento, um projeto de cada vez.</sub>
+  <sub>Construindo minha carreira em tecnologia, um projeto de cada vez.</sub>
 </div>
