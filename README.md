@@ -1,7 +1,10 @@
 <div align="center">
   <h1>Alysson Santos</h1>
-  <p><strong>Desenvolvimento Web e de Sistemas</strong></p>
-  <p>🎓 Sistemas de Informação | UFS</p>
+  <p><strong>🎓 Sistemas de Informação | UFS</strong></p>
+  <p>Desenvolvimento Web e de Sistemas</p>
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=600&lines=Desenvolvimento+Web+e+de+Sistemas;Construindo+minha+carreira+em+tecnologia" alt="Efeito de digitação: Desenvolvimento Web e de Sistemas" />
+  </p>
   <p>
     <a href="https://github.com/AlyssonAPSantos">GitHub</a>
     ·
