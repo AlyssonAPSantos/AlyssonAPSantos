@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Alysson Santos</h1>
-  <p><strong>Desenvolvendo sistemas, jogos e soluções com C/C++</strong></p>
+  <p><strong>Desenvolvimento de sites e sistemas.</strong></p>
   <p>
     <a href="https://github.com/AlyssonAPSantos">GitHub</a>
     ·
