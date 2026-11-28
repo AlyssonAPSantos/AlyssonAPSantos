@@ -11,30 +11,40 @@
 
 <hr />
 
-## Perfil
+## 👨‍💻 Sobre mim
 
-Sou estudante de **Sistemas de Informação na UFS** e desenvolvedor Web e de sistemas em formação. Este perfil reúne projetos práticos, aprendizados e experiências que fazem parte da construção da minha carreira em tecnologia.
+Sou estudante de **Sistemas de Informação na UFS** e desenvolvedor Web e de sistemas em formação. Uso este espaço para apresentar projetos práticos, consolidar conhecimentos e construir minha carreira em tecnologia.
 
-## Direção profissional
+- 🎯 **Foco atual:** Desenvolvimento Web e de sistemas.
+- 🧩 **Projetos práticos:** Sistema de Gestão da Escola de Música e Jogo Resta Um.
+- 📚 **Sempre evoluindo:** Aprendizado contínuo por meio de projetos e experiências práticas.
+
+<hr />
+
+## 🛠 Stack tecnológica
 
 <table>
   <tr>
-    <td width="33%" valign="top"><strong>🌐 Web</strong><br /><sub>Desenvolvimento de sites e experiências digitais.</sub></td>
-    <td width="33%" valign="top"><strong>⚙️ Sistemas</strong><br /><sub>Construção de soluções organizadas e funcionais.</sub></td>
-    <td width="33%" valign="top"><strong>📈 Evolução</strong><br /><sub>Aprendizado contínuo por meio de projetos práticos.</sub></td>
+    <th>Categoria</th>
+    <th>Tecnologias</th>
+  </tr>
+  <tr>
+    <td><strong>Linguagens</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111827" alt="C" />
+      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Versionamento</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    </td>
   </tr>
 </table>
 
-## Stack tecnológica
-
-<p>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111827" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</p>
-
-## Projetos em destaque
+## 🚀 Projetos em destaque
 
 <table>
   <tr>
@@ -51,31 +61,31 @@ Sou estudante de **Sistemas de Informação na UFS** e desenvolvedor Web e de si
   </tr>
 </table>
 
-## Estatísticas no GitHub
+## 📊 Estatísticas no GitHub
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlyssonAPSantos&show_icons=true&theme=transparent&hide_border=true&locale=pt-br&title_color=2F81F7&icon_color=2F81F7" alt="Estatísticas públicas do GitHub" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlyssonAPSantos&layout=compact&theme=transparent&hide_border=true&locale=pt-br&title_color=2F81F7" alt="Linguagens mais utilizadas publicamente" />
 </p>
 
-## Conquistas e destaques
+## 🏆 Conquistas e destaques
 
 - 🎓 **Formação:** estudante de Sistemas de Informação na UFS.
 - 🌐 **Direção profissional:** desenvolvimento Web e de sistemas.
 - 🧩 **Portfólio prático:** projetos desenvolvidos em C e C++.
 - 📚 **Construção contínua:** aprendizado aplicado em projetos reais do perfil.
 
-## Objetivo
+## 🎯 Objetivo
 
 Construir uma carreira sólida em tecnologia, desenvolvendo sites, sistemas e soluções digitais que transformem necessidades em experiências úteis.
 
-## Conecte-se comigo
+## 📫 Conecte-se comigo
 
 <div align="center">
-  <a href="https://github.com/AlyssonAPSantos">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/alysson-apsantos/">LinkedIn</a> ·
-  <a href="https://www.instagram.com/alyssonapsantos/">Instagram</a> ·
-  <a href="mailto:alysson.apsantos.oficial@gmail.com">E-mail</a>
+  <a href="https://github.com/AlyssonAPSantos"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/alysson-apsantos/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/alyssonapsantos/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:alysson.apsantos.oficial@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
   <br /><br />
   <em>Construindo minha carreira em tecnologia, um projeto de cada vez.</em>
 </div>
