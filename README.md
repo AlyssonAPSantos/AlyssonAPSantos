@@ -2,11 +2,6 @@
   <h1>Alysson Santos</h1>
   <p><strong>🎓 Sistemas de Informação | UFS</strong><br />Desenvolvedor Web e de Sistemas</p>
   <p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&lines=Desenvolvimento+Web+e+de+Sistemas;Projetos+pr%C3%A1ticos+e+aprendizado+cont%C3%ADnuo;Construindo+minha+carreira+em+tecnologia" alt="Efeito de digitação" /></p>
-  <p>
-    <a href="https://github.com/AlyssonAPSantos"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="https://www.linkedin.com/in/alysson-apsantos/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://www.instagram.com/alyssonapsantos/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  </p>
 </div>
 
 <hr />
@@ -98,13 +93,13 @@ Construir uma carreira sólida em tecnologia, desenvolvendo sites, sistemas e so
 ## 📫 Conecte-se comigo
 
 <div align="center">
-  <a href="https://github.com/AlyssonAPSantos"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:alysson.apsantos.oficial@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
   <a href="https://www.linkedin.com/in/alysson-apsantos/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/alyssonapsantos/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:alysson.apsantos.oficial@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
   <br /><br />
   <em>Construindo minha carreira em tecnologia, um projeto de cada vez.</em>
 </div>
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AlyssonAPSantos&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=2F81F7&style=flat-square" alt="Visualizações do perfil" />
 </p>
