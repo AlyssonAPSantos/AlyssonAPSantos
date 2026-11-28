@@ -25,7 +25,16 @@ Sou estudante de **Sistemas de Informação na UFS** e desenvolvedor Web e de si
   </tr>
 </table>
 
-## Portfólio em destaque
+## Stack tecnológica
+
+<p>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111827" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+## Projetos em destaque
 
 <table>
   <tr>
@@ -42,25 +51,31 @@ Sou estudante de **Sistemas de Informação na UFS** e desenvolvedor Web e de si
   </tr>
 </table>
 
-## Base tecnológica
+## Estatísticas no GitHub
 
-<p>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111827" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlyssonAPSantos&show_icons=true&theme=transparent&hide_border=true&locale=pt-br&title_color=2F81F7&icon_color=2F81F7" alt="Estatísticas públicas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlyssonAPSantos&layout=compact&theme=transparent&hide_border=true&locale=pt-br&title_color=2F81F7" alt="Linguagens mais utilizadas publicamente" />
 </p>
+
+## Conquistas e destaques
+
+- 🎓 **Formação:** estudante de Sistemas de Informação na UFS.
+- 🌐 **Direção profissional:** desenvolvimento Web e de sistemas.
+- 🧩 **Portfólio prático:** projetos desenvolvidos em C e C++.
+- 📚 **Construção contínua:** aprendizado aplicado em projetos reais do perfil.
 
 ## Objetivo
 
 Construir uma carreira sólida em tecnologia, desenvolvendo sites, sistemas e soluções digitais que transformem necessidades em experiências úteis.
 
-## Conecte-se
+## Conecte-se comigo
 
 <div align="center">
-  <a href="mailto:alysson.apsantos.oficial@gmail.com">✉️ E-mail</a> ·
+  <a href="https://github.com/AlyssonAPSantos">GitHub</a> ·
   <a href="https://www.linkedin.com/in/alysson-apsantos/">LinkedIn</a> ·
-  <a href="https://www.instagram.com/alyssonapsantos/">Instagram</a>
+  <a href="https://www.instagram.com/alyssonapsantos/">Instagram</a> ·
+  <a href="mailto:alysson.apsantos.oficial@gmail.com">E-mail</a>
   <br /><br />
   <em>Construindo minha carreira em tecnologia, um projeto de cada vez.</em>
 </div>
