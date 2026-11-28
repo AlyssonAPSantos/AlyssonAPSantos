@@ -44,23 +44,6 @@ Sou estudante de **Sistemas de Informação na UFS** e desenvolvedor Web e de si
   </tr>
 </table>
 
-## 🚀 Projetos em destaque
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎵 Sistema de Gestão da Escola de Música</h3>
-      <p>Sistema desenvolvido em <strong>C</strong> para gerenciamento de uma escola de música.</p>
-      <a href="https://github.com/AlyssonAPSantos/Sistema_de_Gestao_da_Escola_de_Musica"><strong>Ver projeto →</strong></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎮 Jogo Resta Um</h3>
-      <p>Implementação do clássico jogo de tabuleiro Resta Um em <strong>C++</strong>.</p>
-      <a href="https://github.com/AlyssonAPSantos/Jogo-Resta-Um"><strong>Ver projeto →</strong></a>
-    </td>
-  </tr>
-</table>
-
 ## 📊 Estatísticas no GitHub
 
 <p align="center">
@@ -71,6 +54,35 @@ Sou estudante de **Sistemas de Informação na UFS** e desenvolvedor Web e de si
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlyssonAPSantos&theme=transparent&hide_border=true&locale=pt_BR&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7" alt="Sequência pública de contribuições" />
 </p>
+
+## 🚀 Projetos em destaque
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎵 Sistema de Gestão da Escola de Música</h3>
+      <p>Sistema desenvolvido em <strong>C</strong> para gerenciamento de uma escola de música.</p>
+      <ul>
+        <li>🧩 <strong>Aplicação:</strong> gerenciamento de uma escola de música.</li>
+        <li>💻 <strong>Linguagem:</strong> C.</li>
+      </ul>
+      <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=111827" alt="C" />
+      <br /><br />
+      <a href="https://github.com/AlyssonAPSantos/Sistema_de_Gestao_da_Escola_de_Musica"><strong>Ver projeto →</strong></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎮 Jogo Resta Um</h3>
+      <p>Implementação do clássico jogo de tabuleiro Resta Um em <strong>C++</strong>.</p>
+      <ul>
+        <li>🎲 <strong>Projeto:</strong> jogo clássico de tabuleiro Resta Um.</li>
+        <li>💻 <strong>Linguagem:</strong> C++.</li>
+      </ul>
+      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+      <br /><br />
+      <a href="https://github.com/AlyssonAPSantos/Jogo-Resta-Um"><strong>Ver projeto →</strong></a>
+    </td>
+  </tr>
+</table>
 
 ## 🏆 Conquistas e destaques
 
