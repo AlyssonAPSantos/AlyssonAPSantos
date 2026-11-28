@@ -105,3 +105,6 @@ Construir uma carreira sólida em tecnologia, desenvolvendo sites, sistemas e so
   <br /><br />
   <em>Construindo minha carreira em tecnologia, um projeto de cada vez.</em>
 </div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=AlyssonAPSantos&label=Visualiza%C3%A7%C3%B5es%20do%20perfil&color=2F81F7&style=flat-square" alt="Visualizações do perfil" />
+</p>
