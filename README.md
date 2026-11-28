@@ -64,8 +64,12 @@ Sou estudante de **Sistemas de Informação na UFS** e desenvolvedor Web e de si
 ## 📊 Estatísticas no GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AlyssonAPSantos&show_icons=true&theme=transparent&hide_border=true&locale=pt-br&title_color=2F81F7&icon_color=2F81F7" alt="Estatísticas públicas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlyssonAPSantos&layout=compact&theme=transparent&hide_border=true&locale=pt-br&title_color=2F81F7" alt="Linguagens mais utilizadas publicamente" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AlyssonAPSantos&show_icons=true&theme=transparent&hide_border=true&locale=pt-br&title_color=2F81F7&icon_color=2F81F7" alt="Estatísticas públicas do GitHub" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlyssonAPSantos&layout=compact&theme=transparent&hide_border=true&locale=pt-br&title_color=2F81F7" alt="Linguagens mais utilizadas publicamente" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlyssonAPSantos&theme=transparent&hide_border=true&locale=pt_BR&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7" alt="Sequência pública de contribuições" />
 </p>
 
 ## 🏆 Conquistas e destaques
