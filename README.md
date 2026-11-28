@@ -1,44 +1,44 @@
 <div align="center">
   <h1>Alysson Santos</h1>
-  <p><strong>🎓 Sistemas de Informação | UFS</strong></p>
-  <p>Desenvolvedor Web e de Sistemas</p>
+  <p><strong>🎓 Sistemas de Informação | UFS</strong><br />Desenvolvedor Web e de Sistemas</p>
+  <p><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=650&lines=Desenvolvimento+Web+e+de+Sistemas;Projetos+pr%C3%A1ticos+e+aprendizado+cont%C3%ADnuo" alt="Efeito de digitação: Desenvolvimento Web e de Sistemas" /></p>
   <p>
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=600&lines=Desenvolvimento+Web+e+de+Sistemas;Construindo+minha+carreira+em+tecnologia" alt="Efeito de digitação: Desenvolvimento Web e de Sistemas" />
-  </p>
-  <p>
-    <a href="https://github.com/AlyssonAPSantos">GitHub</a>
-    ·
-    <a href="https://www.linkedin.com/in/alysson-apsantos/">LinkedIn</a>
-    ·
-    <a href="https://www.instagram.com/alyssonapsantos/">Instagram</a>
+    <a href="https://github.com/AlyssonAPSantos"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://www.linkedin.com/in/alysson-apsantos/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://www.instagram.com/alyssonapsantos/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   </p>
 </div>
 
-## Sobre mim
+<hr />
 
-Sou estudante de **Sistemas de Informação na UFS** e desenvolvedor Web e de sistemas. Utilizo este espaço para apresentar meus projetos, consolidar conhecimentos e construir minha carreira em tecnologia com soluções práticas, organizadas e funcionais.
+## Perfil
 
-## Foco profissional
+Sou estudante de **Sistemas de Informação na UFS** e desenvolvedor Web e de sistemas em formação. Uso este espaço para apresentar projetos práticos, consolidar conhecimentos e construir minha carreira em tecnologia com soluções organizadas e funcionais.
+
+## Direção atual
 
 - Desenvolvimento Web e de sistemas
-- Construção de soluções digitais com atenção à organização e à experiência de uso
-- Evolução contínua por meio de projetos práticos e aprendizado consistente
+- Construção de soluções digitais por meio de projetos práticos
+- Evolução contínua com foco em organização, aprendizado e experiência de uso
 
-## Portfólio
+## Portfólio em destaque
 
-### Sistema de Gestão da Escola de Música
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎵 Sistema de Gestão da Escola de Música</h3>
+      <p>Sistema desenvolvido em <strong>C</strong> para gerenciamento de uma escola de música.</p>
+      <a href="https://github.com/AlyssonAPSantos/Sistema_de_Gestao_da_Escola_de_Musica">Explorar projeto →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎮 Jogo Resta Um</h3>
+      <p>Implementação do clássico jogo de tabuleiro Resta Um em <strong>C++</strong>.</p>
+      <a href="https://github.com/AlyssonAPSantos/Jogo-Resta-Um">Explorar projeto →</a>
+    </td>
+  </tr>
+</table>
 
-Sistema desenvolvido em C para gerenciamento de uma escola de música.
-
-[Conhecer o projeto →](https://github.com/AlyssonAPSantos/Sistema_de_Gestao_da_Escola_de_Musica)
-
-### Jogo Resta Um
-
-Implementação do clássico jogo de tabuleiro Resta Um em C++.
-
-[Conhecer o projeto →](https://github.com/AlyssonAPSantos/Jogo-Resta-Um)
-
-## Tecnologias dos projetos atuais
+## Base tecnológica
 
 <p>
   <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
@@ -49,14 +49,14 @@ Implementação do clássico jogo de tabuleiro Resta Um em C++.
 
 ## Objetivo
 
-Construir uma carreira sólida em tecnologia, desenvolvendo sites, sistemas e soluções que transformem necessidades em experiências digitais úteis.
+Construir uma carreira sólida em tecnologia, desenvolvendo sites, sistemas e soluções digitais que transformem necessidades em experiências úteis.
 
-## Contato
+## Conecte-se
 
-- **E-mail:** [alysson.apsantos.oficial@gmail.com](mailto:alysson.apsantos.oficial@gmail.com)
-- **LinkedIn:** [linkedin.com/in/alysson-apsantos](https://www.linkedin.com/in/alysson-apsantos/)
-- **Instagram:** [@alyssonapsantos](https://www.instagram.com/alyssonapsantos/)
+<p>
+  <a href="mailto:alysson.apsantos.oficial@gmail.com">✉️ E-mail</a> ·
+  <a href="https://www.linkedin.com/in/alysson-apsantos/">LinkedIn</a> ·
+  <a href="https://www.instagram.com/alyssonapsantos/">Instagram</a>
+</p>
 
-<div align="center">
-  <sub>Construindo minha carreira em tecnologia, um projeto de cada vez.</sub>
-</div>
+<p><em>Construindo minha carreira em tecnologia, um projeto de cada vez.</em></p>
